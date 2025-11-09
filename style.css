@@ -1,0 +1,99 @@
+/* إعدادات عامة */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* شعار */
+.header {
+  background: #1877f2;
+  text-align: center;
+  padding: 12px;
+}
+
+.header h1 {
+  color: white;
+  font-size: 26px; /* مناسب للموبايل */
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+/* صندوق تسجيل الدخول */
+.login-box {
+  background: #fff;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 8px;
+  width: 92%;           /* ياخذ معظم عرض الهاتف */
+  max-width: 380px;     /* للكمبيوتر */
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* الإدخالات */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* زر الدخول */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #1877f2;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #165cbb;
+}
+
+/* الرسالة */
+#status {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: red;   /* يظهر دائما بالأحمر */
+}
+
+/* روابط */
+.links {
+  margin-top: 12px;
+}
+
+.links a {
+  display: block;
+  margin: 8px 0;
+  color: #1877f2;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.links hr {
+  margin: 12px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.create-btn {
+  background: #42b72a;
+  font-size: 14px;
+}
+
+.create-btn:hover {
+  background: #36a420;
+}
